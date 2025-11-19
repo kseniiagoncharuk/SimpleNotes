@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SimpleNotes</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="new_note">Новая заметка</string>
+    <string name="edit_note">Редактировать заметку</string>
+    <string name="add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+</resources>
